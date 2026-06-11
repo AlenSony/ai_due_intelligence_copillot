@@ -1,0 +1,6 @@
+beautifulsoup4
+requests
+chromadb
+sentence-transformers
+langchain-text-splitters
+groq
