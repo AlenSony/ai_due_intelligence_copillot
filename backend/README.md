@@ -1,6 +1,6 @@
 # AI Due Intelligence Copilot
 
-AI Due Intelligence Copilot is a local multi-agent system designed to assist in financial due diligence by analyzing SEC filings. The project downloads, processes, and embeds SEC filings into a local vector database, and then uses specialized AI agents (powered by a local Ollama instance running Llama 3) to extract and analyze key risk factors and growth strategies.
+git init
 
 ## Features
 
